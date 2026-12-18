@@ -58,6 +58,19 @@ footer{text-align:center;padding:24px 16px;color:var(--mute);font-size:14px}
 .dot{fill:var(--accent2)}.house{fill:var(--accent)}
 @media(prefers-reduced-motion:no-preference){.wave{stroke-dasharray:6 8;animation:w 2.4s linear infinite}@keyframes w{to{stroke-dashoffset:-28}}}
 @media(max-width:760px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}}
+
+/* cliff notes */
+.cliff{margin:6px 0 14px;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:10px;background:var(--chip);color:var(--ink)}
+.cliff>summary{cursor:pointer;padding:9px 12px;font-weight:700;min-height:44px;display:flex;align-items:center;gap:6px;list-style:none;font-family:Calibri,Arial,sans-serif;font-size:.95rem}
+.cliff>summary::-webkit-details-marker{display:none}
+.cliff>summary::after{content:'+';margin-left:auto;font-size:1.2rem;line-height:1;opacity:.7}
+.cliff[open]>summary::after{content:'\2212'}
+.cliff>p{margin:0;padding:0 12px 10px;font-size:.97rem;line-height:1.5}
+.cliff>p.cliff-f{font-size:.84rem;padding-bottom:10px;opacity:.85}
+.cliffbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0;padding:8px 10px;border:1px dashed var(--gold);border-radius:12px;background:var(--card);color:var(--ink);font-size:.9rem}
+.cliffbar b{margin-right:4px}
+.cliffbar button,.cliffbar a{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:99px;padding:6px 11px;font:inherit;font-size:.86rem;cursor:pointer;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+@media print{.cliff{break-inside:avoid}.cliffbar{display:none}}
 </style>
 </head>
 <body>
@@ -95,8 +108,9 @@ footer{text-align:center;padding:24px 16px;color:var(--mute);font-size:14px}
   </div>
 </div></section>
 
+<div style="padding:4px max(5vw,16px) 0"><div class="wrap"><div class="cliffbar" role="group" aria-label="Cliff notes"><b>📝 Cliff notes</b><button type="button" data-c="open">Open all</button><button type="button" data-c="close">Close all</button><a href="/radio-training/help/">Plain-words help</a><a href="/radio-training/help/#glossary">Jargon list</a><a href="/radio-training/help/?from=Radio%20Training%20front%20page#ask">❓ Ask Wayne</a></div></div></div>
 <section class="band alt" id="inside"><div class="wrap">
-  <h2>What's inside</h2>
+  <h2>What's inside</h2><details class="cliff"><summary>📝 Cliff notes</summary><p>A full radio course on one page that works on your phone without internet. It starts with your radios and ends with practice drills. If a word stops you, the plain-words help page explains it.</p><p class="cliff-f"><a href="/radio-training/help/#glossary">Jargon list</a> · <a href="/radio-training/help/?from=Radio%20Training%20front%20page#ask">Ask a question</a></p></details>
   <p class="muted">One page that works offline on your phone, laid out from first steps to advanced.</p>
   <div class="grid">
     <div class="tile"><h3>Your radios, explained</h3><p>Each handheld and the repeater: bands, power, best job, and the settings that matter.</p></div>
@@ -112,7 +126,7 @@ footer{text-align:center;padding:24px 16px;color:var(--mute);font-size:14px}
 
 <section class="band"><div class="wrap two">
   <div>
-    <h2>Get licensed</h2>
+    <h2>Get licensed</h2><details class="cliff"><summary>📝 Cliff notes</summary><p>There are two kinds of license. <b>GMRS</b> is one $35 license with no test that covers your whole immediate family for 10 years. <b>Ham</b> radio needs a test per person: Technician first, then General for long distance.</p><p class="cliff-f"><a href="/radio-training/help/#glossary">Jargon list</a> · <a href="/radio-training/help/?from=Radio%20Training%20front%20page#ask">Ask a question</a></p></details>
     <div class="grid">
       <div class="tile"><span class="badge">No exam</span><h3>GMRS</h3><p>One FCC license covers your whole family for 10 years. Handhelds, mobiles and GMRS repeaters.</p></div>
       <div class="tile"><span class="badge">Entry exam</span><h3>Technician</h3><p>Opens the ham repeaters and local bands, with real range from a handheld.</p></div>
@@ -121,7 +135,7 @@ footer{text-align:center;padding:24px 16px;color:var(--mute);font-size:14px}
     <p class="small muted">Practice for the Technician, General and Extra exams in <a href="/">Danddee Handdee</a>.</p>
   </div>
   <div>
-    <h2>Learn with Wayne</h2>
+    <h2>Learn with Wayne</h2><details class="cliff"><summary>📝 Cliff notes</summary><p>In a class, Wayne programs your family's radios so they all match, helps you get licensed, and runs your first family drill. You keep this training afterward.</p><p class="cliff-f"><a href="/radio-training/help/#glossary">Jargon list</a> · <a href="/radio-training/help/?from=Radio%20Training%20front%20page#ask">Ask a question</a></p></details>
     <p>Wayne is a licensed amateur radio operator in the East Valley. A class with him covers:</p>
     <ol class="steps">
       <li>Programming your family's radios so they all match.</li>
@@ -135,7 +149,7 @@ footer{text-align:center;padding:24px 16px;color:var(--mute);font-size:14px}
 
 <section class="band alt" id="login"><div class="wrap">
   <div class="login">
-    <h2>Family login</h2>
+    <h2>Family login</h2><details class="cliff"><summary>📝 Cliff notes</summary><p>Each family gets its own passcode. Type it once and the training opens on your device. Lost it? Ask the person who shared this page.</p><p class="cliff-f"><a href="/radio-training/help/#glossary">Jargon list</a> · <a href="/radio-training/help/?from=Radio%20Training%20front%20page#ask">Ask a question</a></p></details>
     <form id="gate" autocomplete="off">
       <label for="pw">Family passcode</label>
       <input id="pw" type="password" autocomplete="current-password" required>
@@ -192,6 +206,13 @@ document.getElementById('gate').addEventListener('submit',async ev=>{
   openWith(raw).catch(()=>{msg.className='msg bad';msg.textContent='Something went wrong opening the training.'});
 });
 }
+</script>
+<script>
+(function(){var K='hd-cliff';function ls(v){try{if(v===undefined)return localStorage.getItem(K);localStorage.setItem(K,v)}catch(e){return null}}
+function set(o){[].forEach.call(document.querySelectorAll('details.cliff'),function(d){d.open=o})}
+if(ls()==='open')set(true);
+[].forEach.call(document.querySelectorAll('.cliffbar [data-c]'),function(b){b.addEventListener('click',function(){var o=b.getAttribute('data-c')==='open';set(o);ls(o?'open':'closed')})});
+})();
 </script>
 </body>
 </html>
